@@ -37,6 +37,10 @@ function renderPage(url, result) {
       <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
       <link rel="shortcut icon" href="favicon.ico">
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2.1.1/out/water.min.css" />
+      <script
+        data-goatcounter="https://unfurl-preview.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"
+      ></script>
       <style>
       blockquote {
         margin: 0;
