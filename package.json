@@ -9,7 +9,7 @@
     "unfurl.js": "^6.4.0"
   },
   "scripts": {
-    "test": "npm run lint",
+    "test": "npm run lint && node --test",
     "lint": "eslint \"**/*.js\"",
     "start": "vercel dev"
   },
