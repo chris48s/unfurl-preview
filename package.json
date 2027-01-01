@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "globals": "^17.14.0",
     "vercel": "^69.1.0"
   },
